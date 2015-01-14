@@ -1,8 +1,10 @@
 # Recursos a serem desenvolvidos 14/JAN/2015
 ----------
 
-## Nota:
-Os cadastros complementares serão acessíveis somente por usuários de nível **administrador**
+## Notas:
+> * Os cadastros complementares serão acessíveis somente por usuários de nível **administrador** e **devem ser implementados com Ajax**. 
+> * Usar os formulários de cadastro de Telefone, Endereço e Endereço de Morador como referência.
+
 ## Cadastros complementares
 * Categorias
 * Categorias-valores
@@ -29,4 +31,4 @@ Os cadastros complementares serão acessíveis somente por usuários de nível *
 
 ### Relacionamentos entre pessoas
 * Este é um caso à parte e deverá ser cadastrado o nome do relacionamento, o gênero (M ou F).
-* Após o cadastro do nome do relacionamento deverá ser possível definir o seu relacionamento par (exemplo: Quando alquém é cadastrado como **pai** em um perfil, esse perfil se torna **filho** desse alguém.
+* Após o cadastro do nome do relacionamento deverá ser possível definir o seu relacionamento par (exemplo: Quando alguém é cadastrado como **pai** em um perfil, esse perfil se torna **filho** desse alguém.
